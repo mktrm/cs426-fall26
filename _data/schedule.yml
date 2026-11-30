@@ -29,6 +29,8 @@ holidays:
   "2026-10-12": Fall Break
   "2026-11-25": Thanksgiving Break
   "2026-11-02": No Class
+  "2026-11-23": No Class
+
 
 final:
   dates: Dec 17
@@ -179,27 +181,25 @@ sessions:
   - topic: Web Attacks 
     readings: *web
 
-  - topic: Web Attacks/Network Intro (Guest Lecture)
+  - topic: Web Attack (Guest Lecture)
 
-  - topic: Network Attacks & Defenses
+  - topic: Network Intro
 
-  - topic: AI + Security
+  - topic: Network Attacks
 
-  - topic: AI + Security 2
+  - topic: Network Attacks/Def
 
-  - topic: Symmetric Key Crypto 1
+  - topic: Network Defenses/AI
+
+  - topic: AI/Symmetric Key Crypto 1
 
   - topic: Symmetric Key Crypto 2
     # slides: 19088038
 
   - topic: Public Key Crypto-1
 
-  - topic: Public Key Crypto-2
+  - topic: Public Key Crypto-2/TLS
 
-  - topic: TLS & Privacy
+  # # - topic: TLS & Privacy
 
-  - note: Buffer / Catch-up
-
-  - note: Buffer / Catch-up
-
-  - topic: Final Review
+  # - topic: Final Review
